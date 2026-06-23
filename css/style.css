@@ -1,0 +1,13 @@
+
+:root{--p:#6C5CE7;--s:#14B8A6;--bg:#F8FAFC}
+body{margin:0;font-family:Arial;background:var(--bg);max-width:430px;margin:auto}
+.splash{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:white}
+.logo{width:90px;height:90px;background:var(--p);border-radius:24px;color:white;display:flex;align-items:center;justify-content:center;font-size:42px}
+header{background:var(--p);color:white;padding:20px;border-radius:0 0 24px 24px}
+.card{background:white;margin:12px;padding:16px;border-radius:18px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+input,textarea,select{width:100%;padding:10px;margin:6px 0;border-radius:12px;border:1px solid #ddd}
+button{background:var(--p);color:white;border:0;padding:10px;border-radius:12px}
+nav{position:fixed;bottom:0;left:0;right:0;max-width:430px;margin:auto;display:flex;justify-content:space-around;background:white;padding:10px}
+.hidden{display:none}.page{padding-bottom:80px}
+.progress{height:10px;background:#ddd;border-radius:20px}.progress div{height:10px;background:#14B8A6;border-radius:20px;width:0%}
+.searchBox{padding:12px}

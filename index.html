@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Task Planner Demo</title>
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<div id="splash" class="splash">
+<div class="logo">✓</div>
+<h1>Планировщик задач</h1>
+<p>Demo Version</p>
+</div>
+
+<div id="app" class="hidden">
+<header>
+<h2>Привет, Demo User 👋</h2>
+<div id="stats"></div>
+<div class="progress"><div id="bar"></div></div>
+</header>
+
+<div class="searchBox"><input id="search" placeholder="Поиск задач..." oninput="render()"></div>
+
+<section id="tasksPage" class="page">
+<div id="taskList"></div>
+</section>
+
+<section id="createPage" class="page hidden">
+<div class="card">
+<h3>Создать задачу</h3>
+<input id="title" placeholder="Название">
+<textarea id="desc" placeholder="Описание"></textarea>
+<input placeholder="Срок выполнения">
+<input value="Доступно в полной версии приложения" disabled>
+<button onclick="addTask()">Создать</button>
+</div>
+</section>
+
+<section id="profilePage" class="page hidden">
+<div class="card"><h3>Профиль</h3>
+<p>Demo User</p>
+<p>Совместная работа — доступно в полной версии приложения</p>
+<p>Синхронизация — доступна в полной версии приложения</p>
+</div>
+</section>
+
+<section id="settingsPage" class="page hidden">
+<div class="card"><h3>Настройки</h3>
+<p>Уведомления — доступно в полной версии приложения</p>
+<p>Резервное копирование — доступно в полной версии приложения</p>
+<p>Управление командой — доступно в полной версии приложения</p>
+</div>
+</section>
+
+<nav>
+<button onclick="show('tasksPage')">Задачи</button>
+<button onclick="show('createPage')">Создать</button>
+<button onclick="show('profilePage')">Профиль</button>
+<button onclick="show('settingsPage')">Настройки</button>
+</nav>
+</div>
+<script src="js/app.js"></script>
+</body></html>
